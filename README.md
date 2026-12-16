@@ -183,7 +183,7 @@ cat system_health.log
 
 ## Expected Output Screenshot
 
-![System Monitor Screenshot](system-monitor.png)
+![System Monitor Screenshot](System-monitoring.png1.png)
 
 
 ## Key Learning Outcomes
