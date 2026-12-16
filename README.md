@@ -10,7 +10,7 @@ The Wisecow DevOps Project demonstrates how to package an application into a Doc
 
 Here is the screenshot of the deployed Wisecow application:
 
-![Wisecow Application](wisecow-application.png)
+![Wisecow Application](wisecow-application.png) 
 
 The project uses Docker to build and run the application in an isolated environment and Kubernetes to manage application deployment and networking.
 
