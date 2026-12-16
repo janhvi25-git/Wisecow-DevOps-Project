@@ -75,8 +75,6 @@ docker build -t wisecow-app:v1 .
 docker run -d --name wisecow-container -p 8080:4499 wisecow-app:v1
 ```
 
-**Note:** Adjust the container port according to the port configured in your Dockerfile and application.
-
 ### 4. Kubernetes Deployment
 
 ```bash
@@ -183,29 +181,10 @@ chmod +x system_monitor.sh
 cat system_health.log
 ```
 
-## Expected Output
+## Expected Output Screenshot
 
-```text
-=================================
-     SYSTEM HEALTH MONITOR
-=================================
+![System Monitor Screenshot](system-monitor.png)
 
-CPU Usage: 15%
-Memory Usage: 42%
-Disk Usage: 35%
-Running Processes: 95
-
----------- ALERT REPORT ----------
-
-OK: CPU Usage is normal.
-OK: Memory Usage is normal.
-OK: Disk Usage is normal.
-OK: Running Processes is normal.
-
-Monitoring completed.
-```
-
-*Actual values depend on the Linux system.*
 
 ## Key Learning Outcomes
 
@@ -280,36 +259,9 @@ chmod +x log_analyzer.sh
 
 The script reads the `access.log` file and generates a report containing HTTP status codes, IP address statistics, and frequently requested pages.
 
-## Expected Output
+## Expected Output Screenshot
 
-```text
-================================
-       LOG FILE ANALYZER
-================================
-
-Total Requests: 9
-Successful Requests (200): 6
-Not Found Errors (404): 2
-Server Errors (500): 1
-
-Most Active IP Addresses:
-
-4 192.168.1.10
-3 192.168.1.11
-2 192.168.1.12
-
-Most Requested Pages:
-
-3 /index.html
-2 /about.html
-2 /missing.html
-1 /contact.html
-1 /error.html
-
-Log Analysis Completed!
-```
-
-*The output is based on the sample access.log file.*
+![Log Analyzer Screenshot](log-analyzer.png)
 
 ## Key Learning Outcomes
 
