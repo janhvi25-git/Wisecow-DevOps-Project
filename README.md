@@ -6,6 +6,12 @@ A containerized application deployed using **Docker and Kubernetes**, demonstrat
 
 The Wisecow DevOps Project demonstrates how to package an application into a Docker container and deploy it using Kubernetes.
 
+## Application Screenshot
+
+Here is the screenshot of the deployed Wisecow application:
+
+![Wisecow Application](wisecow-application.png)
+
 The project uses Docker to build and run the application in an isolated environment and Kubernetes to manage application deployment and networking.
 
 ## Technologies Used
