@@ -20,7 +20,7 @@ It covers containerization, orchestration, deployment, and service exposure.
 
 ## Application Screenshot
 
-[Wisecow Application Screenshot](wisecow-application.png)
+![Wisecow Application Screenshot](wisecow-application.png)
 
 ## Technologies Used
 
