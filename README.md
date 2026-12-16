@@ -261,7 +261,7 @@ The script reads the `access.log` file and generates a report containing HTTP st
 
 ## Expected Output Screenshot
 
-![Log Analyzer Screenshot](log-analyzer.png)
+![Log Analyzer Screenshot](Log-File-Analyzer.png)
 
 ## Key Learning Outcomes
 
